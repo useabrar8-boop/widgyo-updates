@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "3.0",
+  "versionCode": 40,
+  "versionName": "3.9.14",
   "apkUrl": "https://raw.githubusercontent.com/useabrar8-boop/widgyo-updates/main/app-release.apk",
-  "changeNotes": "Sunburst clock, Music ON/OFF toggle, colour options on all clocks, Reverse Clock restyle, update check."
+  "changeNotes": "Three Sector Live Clock wallpaper is transparent again - no plate, only hands and dots over your wallpaper. Widget plate colours fixed."
 }
