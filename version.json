@@ -1,6 +1,1 @@
-{
-    "apkUrl": "https://raw.githubusercontent.com/useabrar8-boop/widgyo-updates/main/app-release.apk",
-    "changeNotes": "New Prayer Time widget with district selection. Clock: 100 different designs. Language fixed - Bengali is fully Bengali, English is fully English.",
-    "versionCode": 82,
-    "versionName": "3.9.56"
-}
+{"apkUrl":"https://raw.githubusercontent.com/useabrar8-boop/widgyo-updates/main/app-release.apk","changeNotes":"Prayer times widget redesigned: current waqt big, all five waqts with start-end times, transparent background over your wallpaper. 100 clock designs, all different. Language fixed - Bangla fully Bangla, English fully English.","versionCode":84,"versionName":"3.9.58"}
