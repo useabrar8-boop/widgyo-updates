@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "3.9.14",
-  "apkUrl": "https://raw.githubusercontent.com/useabrar8-boop/widgyo-updates/main/app-release.apk",
-  "changeNotes": "Three Sector Live Clock wallpaper is transparent again - no plate, only hands and dots over your wallpaper. Widget plate colours fixed."
+    "apkUrl": "https://raw.githubusercontent.com/useabrar8-boop/widgyo-updates/main/app-release.apk",
+    "changeNotes": "New Prayer Time widget with district selection. Clock: 100 different designs. Language fixed - Bengali is fully Bengali, English is fully English.",
+    "versionCode": 82,
+    "versionName": "3.9.56"
 }
